@@ -1,0 +1,1 @@
+import os,json,re;e,=os.listdir('/input');n,d,c,a=json.load(open('/input/'+e)).values();json.dump(dict(remember=[a[:100]],reply=' '.join([n,n,'sorry hype.rest safe.rant alone.quest yay'.split()[ord(d[0])%5]]+[i[5:] for i in c if i>'n'and set(re.findall(r'\w\w\w+',i[5:]))&set(re.findall(r'\w\w\w+',a))])),open('/output/'+e[:-2]+'out','w'))
